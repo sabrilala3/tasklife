@@ -8,7 +8,6 @@
 
     <title>Mein Task-Manager</title>
 
-    <!-- CSS einbinden -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,11 +17,29 @@
 
         <h1>Mein Task-Manager</h1>
 
-        <p>Willkommen bei meinem persönlichen Task-Manager!</p>
+        <p>Verwalte deine persönlichen Aufgaben.</p>
+
+        <!-- Eingabebereich -->
+        <div class="input-container">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Neue Aufgabe eingeben..."
+            >
+
+            <button id="addTaskButton">
+                Hinzufügen
+            </button>
+
+        </div>
+
+        <!-- Aufgabenliste -->
+        <ul id="taskList">
+        </ul>
 
     </div>
 
-    <!-- JavaScript einbinden -->
     <script src="script.js"></script>
 
 </body>
