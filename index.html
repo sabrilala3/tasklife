@@ -1,97 +1,29 @@
 
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Meine Aufgaben</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f2f4f8;
-      padding: 40px;
-    }
+    <title>Mein Task-Manager</title>
 
-    .container {
-      max-width: 800px;
-      margin: auto;
-      background: white;
-      padding: 25px;
-      border-radius: 12px;
-    }
-
-    input {
-      padding: 10px;
-      width: 65%;
-    }
-
-    button {
-      padding: 10px;
-      cursor: pointer;
-    }
-
-    li {
-      margin-top: 15px;
-    }
-  </style>
+    <!-- CSS einbinden -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <div class="container">
-    <h1>Meine Aufgaben</h1>
-    <h2>Gebe hier die anstehenden Aufgaben ein</h2>
+    <div class="container">
 
-    <input id="taskInput"
-      placeholder="Neue Aufgabe eingeben...">
+        <h1>Mein Task-Manager</h1>
 
-    <button onclick="addTask()">
-      Hinzufügen
-    </button>
+        <p>Willkommen bei meinem persönlichen Task-Manager!</p>
 
-    <ul id="taskList"></ul>
-  </div>
+    </div>
 
-  <script>
-    function addTask() {
-      const input =
-        document.getElementById("taskInput");
-
-      const task = input.value.trim();
-
-      if (task === "") {
-        return;
-      }
-
-      const li = document.createElement("li");
-
-      const checkbox =
-        document.createElement("input");
-
-      checkbox.type = "checkbox";
-
-      const text =
-        document.createTextNode(" " + task);
-
-      const deleteButton =
-        document.createElement("button");
-
-      deleteButton.textContent = "Löschen";
-
-      deleteButton.onclick = function() {
-        li.remove();
-      };
-
-      li.appendChild(checkbox);
-      li.appendChild(text);
-      li.appendChild(deleteButton);
-
-      document.getElementById("taskList")
-        .appendChild(li);
-
-      input.value = "";
-    }
-  </script>
+    <!-- JavaScript einbinden -->
+    <script src="script.js"></script>
 
 </body>
 </html>
