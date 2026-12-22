@@ -1,0 +1,31 @@
+
+/* Allgemeine Einstellungen */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #263238;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Hauptbereich */
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* Überschrift */
+
+h1 {
+    text-align: center;
+    color: #263238;
+}
