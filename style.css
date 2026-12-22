@@ -1,31 +1,45 @@
 
-/* Allgemeine Einstellungen */
+/* Eingabebereich */
 
-* {
-    box-sizing: border-box;
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
 }
 
-body {
-    font-family: Arial, sans-serif;
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #dce1e5;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Aufgabenliste */
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
     background-color: #f4f6f9;
-    color: #263238;
-    margin: 0;
-    padding: 40px;
-}
-
-/* Hauptbereich */
-
-.container {
-    max-width: 1000px;
-    margin: 0 auto;
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-}
-
-/* Überschrift */
-
-h1 {
-    text-align: center;
-    color: #263238;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
 }
